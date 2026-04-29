@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.20.0",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "first-spfx-react-app",
+    "libraryId": "726f1be0-a2d9-4c6a-ae59-914ceb957c64",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "first-spfx-react-app",
+    "solutionShortDescription": "first-spfx-react-app description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
